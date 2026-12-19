@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Application: Oxygen Not Included\n"
+"POT Version: 2.0\n"
+"Project-Id-Version: MiniLiquidReservoir 1.1.0\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. MiniLiquidReservoir.STRINGS.BUILDINGS.PREFABS.MINILIQUIDRESERVOIR.NAME
+msgctxt "MiniLiquidReservoir.STRINGS.BUILDINGS.PREFABS.MINILIQUIDRESERVOIR.NAME"
+msgid "<link=\"MINILIQUIDRESERVOIR\">Mini Liquid Reservoir</link>"
+msgstr "<link=\"MINILIQUIDRESERVOIR\">小型储液库</link>"
+
+#. MiniLiquidReservoir.STRINGS.BUILDINGS.PREFABS.MINILIQUIDRESERVOIR.DESC
+msgctxt "MiniLiquidReservoir.STRINGS.BUILDINGS.PREFABS.MINILIQUIDRESERVOIR.DESC"
+msgid "A compact 1x2 vertical liquid tank, ideal for tight modular rooms, rocket exterior plumbing, or compact thermal exchange loops as a buffer reservoir."
+msgstr "紧凑的 1×2 立式储液罐，适合塞进狭窄的模块化机房、火箭舱外接管路或紧凑换热回路中作为缓冲液箱。"
+
+#. MiniLiquidReservoir.STRINGS.BUILDINGS.PREFABS.MINILIQUIDRESERVOIR.EFFECT
+msgctxt "MiniLiquidReservoir.STRINGS.BUILDINGS.PREFABS.MINILIQUIDRESERVOIR.EFFECT"
+msgid "Stores up to 1,250 kg (1/4 of a standard Liquid Reservoir) of piped <link=\"ELEMENTS_LIQUID\">Liquid</link> resources in a 1x2 footprint, equipped with a smart automation threshold output port."
+msgstr "可储存最多 1,250 千克（原版储液库 1/4）通过管道输送的<link=\"ELEMENTS_LIQUID\">液体</link>资源，占地仅 1×2 格，配备智能自动化阈值信号输出口。"
